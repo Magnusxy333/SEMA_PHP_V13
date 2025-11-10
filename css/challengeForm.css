@@ -1,0 +1,209 @@
+/* General code */
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+    background-color: rgb(221, 230, 237);
+}
+
+@font-face {
+  font-family: 'Genova';
+  src: url('Genova.otf');
+}
+
+/* header */
+
+.header {
+  height: 100px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  flex-direction: row;
+  justify-content: space-between;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+
+  background-color: black;
+
+  transition: background-color 2000ms;
+}
+
+.header.sticking {
+  background-color: black;
+  font-family: "Genova";
+}
+
+.icon {
+  margin-top: 3px;
+  height: 95px;
+}
+
+.right {
+  display: grid;
+  grid-template-columns: auto auto auto auto auto;
+  place-items: center;
+
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.areas-text {
+  font-size: 23px;
+  text-decoration: none;
+  color: rgb(157, 178, 191);
+
+  font-family: "Genova";
+}
+
+.areas-text:hover {
+  opacity: 70%;
+}
+
+#login-size{
+  font-size:36px
+}
+
+.profile-icon-header {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+/* MAIN */
+
+body {
+    font-family: "Genova";
+    background-color: #f0f4f8; /* Fundo suave */
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.main{
+	margin-top: 140px;
+}
+
+/* Container Principal */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+/* Títulos */
+h1 {
+    text-align: center;
+    color: #c0392b; /* Vermelho de alerta */
+    border-bottom: 3px solid #e74c3c;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+/* Estilo de cada Questão */
+.questao {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #ecf0f1;
+    border-radius: 8px;
+    border-left: 5px solid #3498db;
+}
+.pergunta {
+    font-size: 1.15em;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+/* Opções de Resposta */
+.opcoes label {
+    display: block;
+    margin-bottom: 8px;
+    padding: 10px;
+    background-color: #ffffff;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.opcoes label:hover {
+    background-color: #dce1e6;
+}
+.opcoes input[type="radio"] {
+    margin-right: 10px;
+}
+/* Botão de Envio */
+.botao-enviar {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: #2ecc71; /* Verde de sucesso */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+.botao-enviar:hover {
+    background-color: #27ae60;
+}
+/* Estilo do Resultado */
+.resultado {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background-color: #d4edda; /* Fundo verde claro */
+    color: #155724; /* Texto verde escuro */
+    border: 1px solid #c3e6cb;
+}
+.resultado h2 {
+    margin-top: 0;
+    color: #155724;
+}
+/* Feedback de Resposta (Após submissão) */
+.feedback.correta {
+    color: #27ae60;
+    font-weight: bold;
+}
+.feedback.incorreta {
+    color: #e74c3c;
+    font-weight: bold;
+}
+.opcoes label.correta {
+    background-color: #e6f7eb; /* Realça a correta */
+    border-color: #2ecc71;
+}
+.opcoes label.incorreta {
+    background-color: #fbe6e6; /* Realça a incorreta do usuário */
+    border-color: #e74c3c;
+}
+/* Botão Refazer */
+.botao-refazer {
+    display: block;
+    text-align: center;
+    width: 200px;
+    margin: 10px auto;
+    padding: 10px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.botao-refazer:hover {
+    background-color: #2980b9;
+}
